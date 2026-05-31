@@ -32,7 +32,7 @@ upstream — that is the extension's only unique value.
 ## Install
 
 ```sh
-pi install git:github.com/parnniti/pi-claude-oauth
+pi extension add ./packages/claude-oauth   # or your install path
 pi   # then: /login anthropic  → Claude Pro/Max
 ```
 
